@@ -3,26 +3,26 @@
 「仮想旅日記」のStep1本体と、任意で足せるStep2キットの配布リポジトリです。
 エージェントとのチャットにURLを貼ると、取得・保存・SHA256照合までをエージェントが行います。
 
-## 収録物（v1.0.2）
+## 収録物（v1.0.3）
 
-いずれも `downloads/v1.0.2/` にあります。
+いずれも `downloads/v1.0.3/` にあります。
 
 ### Step1
 
-- `step1-skill-v1.0.2.md` : 仮想旅日記の本体Skill
+- `step1-skill-v1.0.3.md` : 仮想旅日記の本体Skill
 
 ### Step2（任意）
 
-- `step2-installer-v1.0.2.md` : 後付け拡張の対話インストーラ
-- `virtual-trip-operations-v1.0.2.md` : 運営Skill
-- `mascot-photo-production-v1.0.2.md` : 写真Skill
-- `checklist-meal-v1.0.2.md` / `checklist-status-v1.0.2.md` / `checklist-diary-v1.0.2.md` / `checklist-goal-v1.0.2.md` : 枠別チェックリスト
-- `GOAL-template-v1.0.2.md` : 行程と設定の正本 `GOAL.md` の雛形
-- `trip_facts-v1.0.2.py` : 事実取得スクリプト
-- `restaurant-check-runner-v1.0.2.py` : 食事店チェック（任意）
-- `state-template-v1.0.2.yaml` : 現在状態のテンプレート
-- `cron-01-lunch-v1.0.2.md` 〜 `cron-05-goal-v1.0.2.md` : 定期実行5本の詳細
-- `image-check-criteria-v1.0.2.md` : 画像判定の基準
+- `step2-installer-v1.0.3.md` : 後付け拡張の対話インストーラ
+- `virtual-trip-operations-v1.0.3.md` : 運営Skill
+- `mascot-photo-production-v1.0.3.md` : 写真Skill
+- `checklist-meal-v1.0.3.md` / `checklist-status-v1.0.3.md` / `checklist-diary-v1.0.3.md` / `checklist-goal-v1.0.3.md` : 枠別チェックリスト
+- `GOAL-template-v1.0.3.md` : 行程と設定の正本 `GOAL.md` の雛形
+- `trip_facts-v1.0.3.py` : 事実取得スクリプト
+- `restaurant-check-runner-v1.0.3.py` : 食事店チェック（任意）
+- `state-template-v1.0.3.yaml` : 現在状態のテンプレート
+- `cron-01-lunch-v1.0.3.md` 〜 `cron-05-goal-v1.0.3.md` : 定期実行5本の詳細
+- `image-check-criteria-v1.0.3.md` : 画像判定の基準
 
 ### 共通
 
@@ -53,7 +53,8 @@ sha256sum -c 02-SHA256SUMS.txt
 
 ## バージョン
 
-- `downloads/v1.0.2/` : 現行版
+- `downloads/v1.0.3/` : 現行版
+- `downloads/v1.0.2/` : 旧版
 
 修正するときはバージョンを上げ、旧版を上書きせずに新しいディレクトリへ置きます。
 
@@ -65,4 +66,4 @@ sha256sum -c 02-SHA256SUMS.txt
 
 ## ライセンス
 
-MIT。詳細は [LICENSE](downloads/v1.0.2/LICENSE) を参照してください。
+MIT。詳細は [LICENSE](downloads/v1.0.3/LICENSE) を参照してください。
