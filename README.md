@@ -13,26 +13,26 @@
 「無料・スマホだけで1日4枠が届く」とは案内しません。
 新規の無料アカウントで通常日の4枠すべての着信を実機で確認できていない間は、手動または試験中と明記します。
 
-## 収録物（v1.0.4）
+## 収録物（v1.0.5）
 
-いずれも `downloads/v1.0.4/` にあります。
+いずれも `downloads/v1.0.5/` にあります。
 
 ### Step1
 
-- `step1-skill-v1.0.4.md` : 仮想旅日記の本体Skill
+- `step1-skill-v1.0.5.md` : 仮想旅日記の本体Skill
 
 ### Step2（任意）
 
-- `step2-installer-v1.0.4.md` : 後付け拡張の対話インストーラ
-- `virtual-trip-operations-v1.0.4.md` : 運営Skill
-- `mascot-photo-production-v1.0.4.md` : 写真Skill
-- `checklist-meal-v1.0.4.md` / `checklist-status-v1.0.4.md` / `checklist-diary-v1.0.4.md` / `checklist-goal-v1.0.4.md` : 枠別チェックリスト
-- `GOAL-template-v1.0.4.md` : 行程と設定の正本 `GOAL.md` の雛形
-- `trip_facts-v1.0.4.py` : 事実取得スクリプト
-- `restaurant-check-runner-v1.0.4.py` : 食事店チェック（任意）
-- `state-template-v1.0.4.yaml` : 現在状態のテンプレート
-- `cron-01-lunch-v1.0.4.md` 〜 `cron-05-goal-v1.0.4.md` : 定期実行5本の詳細
-- `image-check-criteria-v1.0.4.md` : 画像判定の基準
+- `step2-installer-v1.0.5.md` : 後付け拡張の対話インストーラ
+- `virtual-trip-operations-v1.0.5.md` : 運営Skill
+- `mascot-photo-production-v1.0.5.md` : 写真Skill
+- `checklist-meal-v1.0.5.md` / `checklist-status-v1.0.5.md` / `checklist-diary-v1.0.5.md` / `checklist-goal-v1.0.5.md` : 枠別チェックリスト
+- `GOAL-template-v1.0.5.md` : 行程と設定の正本 `GOAL.md` の雛形
+- `trip_facts-v1.0.5.py` : 事実取得スクリプト
+- `restaurant-check-runner-v1.0.5.py` : 食事店チェック（任意）
+- `state-template-v1.0.5.yaml` : 現在状態のテンプレート
+- `cron-01-lunch-v1.0.5.md` 〜 `cron-05-goal-v1.0.5.md` : 定期実行5本の詳細
+- `image-check-criteria-v1.0.5.md` : 画像判定の基準
 
 ### 共通
 
@@ -75,7 +75,9 @@ sha256sum -c 02-SHA256SUMS.txt
 
 ## バージョン
 
-- `downloads/v1.0.4/` : 現行版
+- `downloads/v1.0.5/` : 現行版
+- `downloads/v1.0.4/` : 旧版
+- `downloads/v1.0.4/` : 旧版
 - `downloads/v1.0.3/` : 旧版
 - `downloads/v1.0.2/` : 旧版
 
@@ -89,4 +91,4 @@ sha256sum -c 02-SHA256SUMS.txt
 
 ## ライセンス
 
-MIT。詳細は [LICENSE](downloads/v1.0.4/LICENSE) を参照してください。
+MIT。詳細は [LICENSE](downloads/v1.0.5/LICENSE) を参照してください。
