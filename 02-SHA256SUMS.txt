@@ -1,12 +1,12 @@
 # リポジトリのルートから: sha256sum -c 02-SHA256SUMS.txt
-8590ed6b77f43d082a6440df4174752e794aac967e3508de2a242aa72f7576d9  downloads/v1.0.4/step1-skill-v1.0.4.md
+22bb917c11389171ebb098c22f501eb8369ac014104cc49b63e9d3d523260e3f  downloads/v1.0.4/step1-skill-v1.0.4.md
 e2fd5a56b35555faf6204ea2b6e913ada193f1ad9e1ea065164247207c4830df  downloads/v1.0.4/step2-installer-v1.0.4.md
-386a49487a00d82f09dcd3768790e10a8b509d5f8008b0685d26935a22c36ad5  downloads/v1.0.4/virtual-trip-operations-v1.0.4.md
+2054bdb224fd6dd619eecb6af3aa7cdeb1bdd6878166dd0e7156d39b6bfd82e4  downloads/v1.0.4/virtual-trip-operations-v1.0.4.md
 da53b6a42b6fab9cd87e2ff1e3db2830176b04502680ab07d5da7387cbf7b1be  downloads/v1.0.4/mascot-photo-production-v1.0.4.md
 097a1d35250a70a7c7593c134d7f824be12dfcfa6b50b4ad4daae0ff947ca2b4  downloads/v1.0.4/checklist-meal-v1.0.4.md
 6fd5a9e306800ed070254aa78d017e84b36a4fd1ea1c8ffa08b386dd552ea6c9  downloads/v1.0.4/checklist-status-v1.0.4.md
-3212ca8d63f6ac91a30740e268096419b0bf06effc54aa3aea9b6a90186825e8  downloads/v1.0.4/checklist-diary-v1.0.4.md
-2e2c10f870fae989d6d03980e610367e1366cfaaed7efa5293ef2d5918bee36c  downloads/v1.0.4/checklist-goal-v1.0.4.md
+a31a5d4732e1cbeb7a18b8af0042864d54f70f91ffcd064790adfe1ee43681aa  downloads/v1.0.4/checklist-diary-v1.0.4.md
+6d09a724f8a9d763245b0016e67b46c79f2d48605ced40333a552fc8f23bb78f  downloads/v1.0.4/checklist-goal-v1.0.4.md
 e9d02937e113022178dbabfe705ee305c2737bcf7057df41ab8b29ab988fa027  downloads/v1.0.4/trip_facts-v1.0.4.py
 667afe29ff01928ed1b2541b208b7b24465a616837fde7f98f4c9cdb0c07f745  downloads/v1.0.4/restaurant-check-runner-v1.0.4.py
 76a9ff7c71cbe1cd40d60286a8aa3503bcccf7caf06a10f8c41ed19d303b4b9b  downloads/v1.0.4/state-template-v1.0.4.yaml
@@ -16,7 +16,7 @@ fca9d419bdf33039636cfb5315f33c4e96728d0f8f510a2d277b9f70f9ed4e5b  downloads/v1.0
 66817016eb9676b6342612f79cddd5c7f6b19506976758fb7445bf2a4d83f80c  downloads/v1.0.4/cron-04-diary-v1.0.4.md
 61f7d7970f27a0d50f2557aa3ff2fc2357dfeec7ab7afa7eba445afa0aa07c25  downloads/v1.0.4/cron-05-goal-v1.0.4.md
 daa70f6cf29fa7bc417ddcd1f45be5b7f479a44ec582fb4c745a072e076b4a75  downloads/v1.0.4/image-check-criteria-v1.0.4.md
-bd932b1c2f6977aad141d3e396d3f0e737d62be8eeb9475fadad0864f479ae5a  downloads/v1.0.4/GOAL-template-v1.0.4.md
+4ac06670d1bf251d4e9d37a753cce8ec49242ee4f40693b25011c1b9e92aef62  downloads/v1.0.4/GOAL-template-v1.0.4.md
 a349e5a149b0f04c0f21978fd8d141096582a451e329591e87e719fb75695017  downloads/v1.0.4/README.txt
 2339695ad34d5eedb8625b9a9506881fa9ae803d3c257656d00a90d5ef86f870  downloads/v1.0.4/LICENSE
-91db8820e2eca2578f9269785a652b8e92d7d29492ee63422472fea090e62726  downloads/v1.0.4/MANIFEST.txt
+68cd9ef2376a74ba93fc97f8a8245d27bbf6f6dd61831b0e3813b801d6880725  downloads/v1.0.4/MANIFEST.txt
