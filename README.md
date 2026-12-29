@@ -2,6 +2,8 @@
 
 「仮想旅日記」のStep1本体と、任意で足せるStep2キットの配布リポジトリです。
 正規の導線はコピペです。
+すでに旧版を入れた人は、案内ページの「すでに入れた人へ」更新カードだけを旅のチャットへ貼ってください。
+その更新にGitHubやファイル取得は要りません。
 案内ページのパーツを1つ貼って送信し、受け取り確認を待ってから次を貼ります。
 最後以外のパーツでは待機の案内だけが出て、最後のパーツで保存と最初の質問が始まります。
 ダウンロードとURLは、末尾の折りたたみ「復旧・照合用（通常は使いません）」だけに置きます。
@@ -13,26 +15,28 @@
 「無料・スマホだけで1日4枠が届く」とは案内しません。
 新規の無料アカウントで通常日の4枠すべての着信を実機で確認できていない間は、手動または試験中と明記します。
 
-## 収録物（v1.0.6）
+## 収録物（v1.0.7）
 
-いずれも `downloads/v1.0.6/` にあります。
+いずれも `downloads/v1.0.7/` にあります。
 
 ### Step1
 
-- `step1-skill-v1.0.6.md` : 仮想旅日記の本体Skill
+- `step1-skill-v1.0.7.md` : 仮想旅日記の本体Skill
 
 ### Step2（任意）
 
-- `step2-installer-v1.0.6.md` : 後付け拡張の対話インストーラ
-- `virtual-trip-operations-v1.0.6.md` : 運営Skill
-- `mascot-photo-production-v1.0.6.md` : 写真Skill
-- `checklist-meal-v1.0.6.md` / `checklist-status-v1.0.6.md` / `checklist-diary-v1.0.6.md` / `checklist-goal-v1.0.6.md` : 枠別チェックリスト
-- `GOAL-template-v1.0.6.md` : 行程と設定の正本 `GOAL.md` の雛形
-- `trip_facts-v1.0.6.py` : 事実取得スクリプト
-- `restaurant-check-runner-v1.0.6.py` : 食事店チェック（任意）
-- `state-template-v1.0.6.yaml` : 現在状態のテンプレート
-- `cron-01-lunch-v1.0.6.md` 〜 `cron-05-goal-v1.0.6.md` : 定期実行5本の詳細
-- `image-check-criteria-v1.0.6.md` : 画像判定の基準
+- `step2-installer-v1.0.7.md` : 後付け拡張の対話インストーラ
+- `virtual-trip-operations-v1.0.7.md` : 運営Skill
+- `mascot-photo-production-v1.0.7.md` : 写真Skill
+- `checklist-meal-v1.0.7.md` / `checklist-status-v1.0.7.md` / `checklist-diary-v1.0.7.md` / `checklist-goal-v1.0.7.md` : 枠別チェックリスト
+- `GOAL-template-v1.0.7.md` : 行程と設定の正本 `GOAL.md` の雛形
+- `trip_facts-v1.0.7.py` : 事実取得スクリプト
+- `restaurant-check-runner-v1.0.7.py` : 食事店チェック（任意）
+- `state-template-v1.0.7.yaml` : 現在状態のテンプレート
+- `cron-01-lunch-v1.0.7.md` 〜 `cron-05-goal-v1.0.7.md` : 定期実行5本の詳細
+- `image-check-criteria-v1.0.7.md` : 画像判定の基準
+- `maps-v1.0.7.py` : Google Mapsヘルパー（任意付録。初心者は未導入が既定）
+- `maps-compat-test-v1.0.7.py` : 付録の互換テスト
 
 ### 共通
 
@@ -75,7 +79,8 @@ sha256sum -c 02-SHA256SUMS.txt
 
 ## バージョン
 
-- `downloads/v1.0.6/` : 現行版
+- `downloads/v1.0.7/` : 現行版
+- `downloads/v1.0.6/` : 旧版
 - `downloads/v1.0.5/` : 旧版
 - `downloads/v1.0.4/` : 旧版
 - `downloads/v1.0.3/` : 旧版
@@ -88,8 +93,8 @@ sha256sum -c 02-SHA256SUMS.txt
 - APIキーはチャットに貼らないでください。実行環境のシークレット設定欄など、安全な入力先に本人が入力します。
 - Step2のC1まとめ動画とC2実写参照はAPIキー不要でスマホのまま進められます。A系Google Maps APIとB2画像判定はキーの発行と登録が要るため、PCでの作業を推奨します。PCが使えない場合はその項目だけ保留にしてください。
 - 外部APIと画像の生成・判定は、無料枠の範囲だけで動かし、1日と旅全体の上限を決めてから有効にしてください。
-- `trip_facts.py` の Places と経路の機能は、別途用意するGoogle Mapsヘルパー（既定名 `maps.py`）が必要です。ヘルパーが無い場合は、その機能を保留にしてください。詳しくは `README.txt` を参照してください。
+- `trip_facts.py` の Places と経路の機能は、任意付録のGoogle Mapsヘルパー（`maps-v1.0.7.py`）と本人のAPIキーが必要です。初心者は未導入が既定です。付録やキーが無い場合は、その機能を保留にしてください。A3とA4は付録未対応で保留です。詳しくは `README.txt` を参照してください。
 
 ## ライセンス
 
-MIT。詳細は [LICENSE](downloads/v1.0.6/LICENSE) を参照してください。
+MIT。詳細は [LICENSE](downloads/v1.0.7/LICENSE) を参照してください。
