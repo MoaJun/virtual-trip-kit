@@ -15,28 +15,28 @@
 「無料・スマホだけで1日4枠が届く」とは案内しません。
 新規の無料アカウントで通常日の4枠すべての着信を実機で確認できていない間は、手動または試験中と明記します。
 
-## 収録物（v1.0.7）
+## 収録物（v1.0.8）
 
-いずれも `downloads/v1.0.7/` にあります。
+いずれも `downloads/v1.0.8/` にあります。
 
 ### Step1
 
-- `step1-skill-v1.0.7.md` : 仮想旅日記の本体Skill
+- `step1-skill-v1.0.8.md` : 仮想旅日記の本体Skill
 
 ### Step2（任意）
 
-- `step2-installer-v1.0.7.md` : 後付け拡張の対話インストーラ
-- `virtual-trip-operations-v1.0.7.md` : 運営Skill
-- `mascot-photo-production-v1.0.7.md` : 写真Skill
-- `checklist-meal-v1.0.7.md` / `checklist-status-v1.0.7.md` / `checklist-diary-v1.0.7.md` / `checklist-goal-v1.0.7.md` : 枠別チェックリスト
-- `GOAL-template-v1.0.7.md` : 行程と設定の正本 `GOAL.md` の雛形
-- `trip_facts-v1.0.7.py` : 事実取得スクリプト
-- `restaurant-check-runner-v1.0.7.py` : 食事店チェック（任意）
-- `state-template-v1.0.7.yaml` : 現在状態のテンプレート
-- `cron-01-lunch-v1.0.7.md` 〜 `cron-05-goal-v1.0.7.md` : 定期実行5本の詳細
-- `image-check-criteria-v1.0.7.md` : 画像判定の基準
-- `maps-v1.0.7.py` : Google Mapsヘルパー（任意付録。初心者は未導入が既定）
-- `maps-compat-test-v1.0.7.py` : 付録の互換テスト
+- `step2-installer-v1.0.8.md` : 後付け拡張の対話インストーラ
+- `virtual-trip-operations-v1.0.8.md` : 運営Skill
+- `mascot-photo-production-v1.0.8.md` : 写真Skill
+- `checklist-meal-v1.0.8.md` / `checklist-status-v1.0.8.md` / `checklist-diary-v1.0.8.md` / `checklist-goal-v1.0.8.md` : 枠別チェックリスト
+- `GOAL-template-v1.0.8.md` : 行程と設定の正本 `GOAL.md` の雛形
+- `trip_facts-v1.0.8.py` : 事実取得スクリプト
+- `restaurant-check-runner-v1.0.8.py` : 食事店チェック（任意）
+- `state-template-v1.0.8.yaml` : 現在状態のテンプレート
+- `cron-01-lunch-v1.0.8.md` 〜 `cron-05-goal-v1.0.8.md` : 定期実行5本の詳細
+- `image-check-criteria-v1.0.8.md` : 画像判定の基準
+- `maps-v1.0.8.py` : Google Mapsヘルパー（任意付録。初心者は未導入が既定）
+- `maps-compat-test-v1.0.8.py` : 付録の互換テスト
 
 ### 共通
 
@@ -57,6 +57,11 @@ Step1だけなら、Step2のファイルは不要です。Step2はStep1の後で
 店名、所在地、名指しする料理は公式情報を優先して確認し、未確認の店構えは想像で創作しません。
 実写参照は必須ではなく、Step2任意で、用途ごとの利用条件を確認できた素材だけを使います。
 その日のまとめ動画もStep2の任意実験で、日記を先に配信し、動画の失敗や遅延で日記を止めたり再送したりしません。
+通常日は、成功した静止画3〜4枚から約10秒の動画を1回の生成で作ることを既定とし、5場面・12.5秒は検証候補です。
+試行＝生成サービスへの1リクエスト。分割・補送・失敗も同じ1日1本の上限に含む。編集のみ別計上、と数え、試行は1日1本につき初回込み2回までです。
+品質不良や一時的な失敗は条件を直して残り1回だけとし、403・プラン制限・残量不足は即座に終了して、利用可能と確認できるまで再試行しません。
+補送は対象日の通算2試行をリセットせず、実行日全体でも通常分と合わせて生成リクエスト最大2回までとし、本人が希望した場合のみ1日1本までです。
+最終日の8場面・15〜20秒は、4場面のクリップ2本を各1回・合計2回で生成して結合する検証候補です。
 
 <details>
 <summary>復旧・照合用（通常は使いません）</summary>
@@ -79,7 +84,8 @@ sha256sum -c 02-SHA256SUMS.txt
 
 ## バージョン
 
-- `downloads/v1.0.7/` : 現行版
+- `downloads/v1.0.8/` : 現行版
+- `downloads/v1.0.7/` : 旧版
 - `downloads/v1.0.6/` : 旧版
 - `downloads/v1.0.5/` : 旧版
 - `downloads/v1.0.4/` : 旧版
@@ -93,8 +99,8 @@ sha256sum -c 02-SHA256SUMS.txt
 - APIキーはチャットに貼らないでください。実行環境のシークレット設定欄など、安全な入力先に本人が入力します。
 - Step2のC1まとめ動画とC2実写参照はAPIキー不要でスマホのまま進められます。A系Google Maps APIとB2画像判定はキーの発行と登録が要るため、PCでの作業を推奨します。PCが使えない場合はその項目だけ保留にしてください。
 - 外部APIと画像の生成・判定は、無料枠の範囲だけで動かし、1日と旅全体の上限を決めてから有効にしてください。
-- `trip_facts.py` の Places と経路の機能は、任意付録のGoogle Mapsヘルパー（`maps-v1.0.7.py`）と本人のAPIキーが必要です。初心者は未導入が既定です。付録やキーが無い場合は、その機能を保留にしてください。A3とA4は付録未対応で保留です。詳しくは `README.txt` を参照してください。
+- `trip_facts.py` の Places と経路の機能は、任意付録のGoogle Mapsヘルパー（`maps-v1.0.8.py`）と本人のAPIキーが必要です。初心者は未導入が既定です。付録やキーが無い場合は、その機能を保留にしてください。A3とA4は付録未対応で保留です。詳しくは `README.txt` を参照してください。
 
 ## ライセンス
 
-MIT。詳細は [LICENSE](downloads/v1.0.7/LICENSE) を参照してください。
+MIT。詳細は [LICENSE](downloads/v1.0.8/LICENSE) を参照してください。
